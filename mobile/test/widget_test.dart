@@ -100,7 +100,9 @@ void main() {
     );
     await tester.pump();
     expect(find.bySemanticsLabel('Buzz'), findsOneWidget);
-    expect(find.text('Scan a QR code'), findsOneWidget);
+    expect(find.text('Sign in with builderlab'), findsOneWidget);
+    expect(find.text('Other options'), findsOneWidget);
+    expect(find.text('Scan a QR code'), findsNothing);
   });
 }
 
